@@ -1,0 +1,108 @@
+{
+    "connection": {
+        "host": "127.0.0.1",
+        "port": 502
+    },
+    "registers": [
+        {
+            "device": 1,
+            "addressType": "4X",
+            "address": 40001,
+            "format": "dec16",
+            "period": 1000,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 1
+        },
+        {
+            "device": 1,
+            "addressType": "4X",
+            "address": 40002,
+            "format": "dec16",
+            "period": 1000,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 1
+        },
+        {
+            "device": 1,
+            "addressType": "4X",
+            "address": 40003,
+            "format": "dec32",
+            "period": 2000,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 2
+        },
+        {
+            "device": 1,
+            "addressType": "4X",
+            "address": 40005,
+            "format": "float",
+            "period": 5000,
+            "registerOrder": "big-endian",
+            "divider": 100,
+            "count": 2
+        },
+        {
+            "device": 1,
+            "addressType": "3X",
+            "address": 30001,
+            "format": "dec16",
+            "period": 1500,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 1
+        },
+        {
+            "device": 1,
+            "addressType": "3X",
+            "address": 30002,
+            "format": "dec32",
+            "period": 3000,
+            "registerOrder": "little-endian",
+            "divider": 10,
+            "count": 2
+        },
+        {
+            "device": 2,
+            "addressType": "4X",
+            "address": 40001,
+            "format": "dec16",
+            "period": 2000,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 1
+        },
+        {
+            "device": 2,
+            "addressType": "4X",
+            "address": 40010,
+            "format": "string",
+            "period": 10000,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 10
+        },
+        {
+            "device": 2,
+            "addressType": "0X",
+            "address": 1,
+            "format": "dec8",
+            "period": 500,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 1
+        },
+        {
+            "device": 2,
+            "addressType": "0X",
+            "address": 8,
+            "format": "dec8",
+            "period": 500,
+            "registerOrder": "big-endian",
+            "divider": 1,
+            "count": 1
+        }
+    ]
+}
